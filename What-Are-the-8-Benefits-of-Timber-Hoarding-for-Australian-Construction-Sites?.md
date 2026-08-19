@@ -1,4 +1,4 @@
-Construction sites across Australia require practical measures to separate active work zones from surrounding areas while maintaining safety, security and site organisation. For major commercial and government projects, **[[timber hoarding](https://pandcfencing.com.au/why-timber-hoarding-is-essential/?utm_source=chatgpt.com)](https://pandcfencing.com.au/why-timber-hoarding-is-essential/?utm_source=chatgpt.com)** can provide a solid temporary barrier around construction areas, helping manage access and reduce exposure to hazards. From infrastructure upgrades to education developments, hoarding can support safer and more controlled project environments.
+Construction sites across Australia require practical measures to separate active work zones from surrounding areas while maintaining safety, security and site organisation. For major commercial and government projects, [timber hoarding](https://pandcfencing.com.au/why-timber-hoarding-is-essential/)] can provide a solid temporary barrier around construction areas, helping manage access and reduce exposure to hazards. From infrastructure upgrades to education developments, hoarding can support safer and more controlled project environments.
 
 ## 1. Improves Site Security
 
@@ -20,7 +20,7 @@ Large projects may involve workers, subcontractors, delivery vehicles and heavy 
 
 Hoarding can be integrated with suitable gates and controlled access points. This allows authorised personnel and deliveries to enter through designated locations while limiting access elsewhere.
 
-When selecting a **[[fencing contractor](https://pandcfencing.com.au/how-to-choose-the-right-fencing-contractor/?utm_source=chatgpt.com)](https://pandcfencing.com.au/how-to-choose-the-right-fencing-contractor/?utm_source=chatgpt.com)**, project managers should consider the site's layout, access requirements, expected project duration and applicable safety obligations.
+When selecting a [fencing contractor](https://pandcfencing.com.au/how-to-choose-the-right-fencing-contractor)], project managers should consider the site's layout, access requirements, expected project duration and applicable safety obligations.
 
 ## 4. Reduces Visibility Into Work Areas
 
