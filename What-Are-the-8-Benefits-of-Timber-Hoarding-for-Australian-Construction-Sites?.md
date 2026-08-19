@@ -1,4 +1,4 @@
-Construction sites across Australia require practical measures to separate active work zones from surrounding areas while maintaining safety, security and site organisation. For major commercial and government projects, [timber hoarding](https://pandcfencing.com.au/why-timber-hoarding-is-essential/)can provide a solid temporary barrier around construction areas, helping manage access and reduce exposure to hazards. From infrastructure upgrades to education developments, hoarding can support safer and more controlled project environments.
+Construction sites across Australia require practical measures to separate active work zones from surrounding areas while maintaining safety, security and site organisation. For major commercial and government projects, [timber hoarding](https://pandcfencing.com.au/why-timber-hoarding-is-essential/) can provide a solid temporary barrier around construction areas, helping manage access and reduce exposure to hazards. From infrastructure upgrades to education developments, hoarding can support safer and more controlled project environments.
 
 ## 1. Improves Site Security
 
